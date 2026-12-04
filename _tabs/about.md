@@ -38,4 +38,4 @@ My focus is application security and responsible disclosure. I explore AI-assist
 
 ## Contact
 
-[Email](mailto:vuvannam.sec@gmail.com) · [GitHub](https://github.com/namvuvan-research) · [LinkedIn](https://www.linkedin.com/in/namvuvan-security) · [HackerOne](https://hackerone.com/vuvannam-sec)
+[Email](mailto:contact.vuvannam@gmail.com) · [GitHub](https://github.com/namvuvan-research) · [LinkedIn](https://www.linkedin.com/in/namvuvan-security) · [HackerOne](https://hackerone.com/vuvannam-sec)
